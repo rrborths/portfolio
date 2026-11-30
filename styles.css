@@ -1445,7 +1445,7 @@ a.tool {
     cursor: pointer;
 }
 
-.tool:hover {
+.tool:not(.retired):hover {
     border-color: var(--accent);
     transform: translateY(-3px);
     background: rgba(6, 182, 212, 0.04);
