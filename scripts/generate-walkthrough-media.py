@@ -156,7 +156,7 @@ def generate_page(slug: str, spec: dict, timeline: dict, export: dict,
 <body class="walkthrough-page">
   <nav class="nav"><div class="wrap nav-inner">
     <a class="brand" href="/" aria-label="Ryan Borths — home"><img class="brand-mark" src="/brand-mark.png" alt="" width="64" height="44"><span>Ryan Borths</span></a>
-    <a class="walkthrough-back" href="/#featured-builds">← All featured builds</a>
+    <a class="walkthrough-back" href="/#featured-builds">← All case studies</a>
   </div></nav>
   <main id="main" class="walkthrough-main wrap">
     <a class="walkthrough-skip" href="#walkthrough-video">Skip to video</a>
