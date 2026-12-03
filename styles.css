@@ -3264,3 +3264,128 @@ body.home .timeline-earlier {
     flex: none;
     white-space: nowrap;
 }
+
+/* ---------- Homepage redesign pass (body.home only) ---------- */
+
+/* Skip link: hidden until focused */
+body.home .skip-link {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 100;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 14px;
+    transform: translateY(-160%);
+    transition: transform 200ms ease;
+}
+
+body.home .skip-link:focus {
+    transform: translateY(0);
+}
+
+body.home main:focus {
+    outline: none;
+}
+
+/* Visible keyboard focus on every interactive element */
+body.home a:focus-visible,
+body.home button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+body.home .btn:focus-visible,
+body.home .nav-cta:focus-visible {
+    border-radius: 999px;
+}
+
+body.home .contact-card:focus-visible,
+body.home .walkthrough-preview:focus-visible {
+    border-radius: var(--radius);
+}
+
+/* Press feedback */
+body.home .btn:active,
+body.home .nav-cta:active {
+    transform: translateY(1px) scale(0.98);
+}
+
+/* Cards that are not links should not lift like links */
+body.home .metric:hover {
+    transform: none;
+    border-color: var(--line);
+}
+
+body.home .metric.dark:hover {
+    border-color: var(--ink);
+}
+
+body.home .case:not(:has(a)):hover {
+    transform: none;
+    box-shadow: none;
+}
+
+body.home .case:not(.feature):not(:has(a)):hover {
+    border-color: var(--line);
+}
+
+body.home .case:not(:has(a)):hover::before {
+    width: 0;
+}
+
+/* No orphaned words in headings; better rag in paragraphs */
+body.home h1,
+body.home .section-title,
+body.home .case h3,
+body.home .contact-head h2 {
+    text-wrap: balance;
+}
+
+body.home .section-lede,
+body.home .hero-sub,
+body.home .case-body,
+body.home .metric-context,
+body.home .job-bullets li,
+body.home .contact-head p {
+    text-wrap: pretty;
+}
+
+/* Separate Proof from Case Studies (same paper background) */
+body.home #cases {
+    border-top: 1px solid var(--line);
+}
+
+/* Spacing formerly inline on feature case cards */
+body.home .case-feature-text h3 {
+    margin-top: 18px;
+}
+
+body.home .case-feature-text .case-body {
+    margin-top: 14px;
+}
+
+body.home .case-feature-text .case-result {
+    margin-top: 24px;
+}
+
+body.home .job-role-note {
+    color: var(--muted);
+    font-style: italic;
+}
+
+body.home .contact-note {
+    color: var(--muted-dark);
+    font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.home .btn:active,
+    body.home .nav-cta:active {
+        transform: none;
+    }
+}
