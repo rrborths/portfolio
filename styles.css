@@ -3389,3 +3389,9 @@ body.home .contact-note {
         transform: none;
     }
 }
+
+/* Longer problem-first headline: smaller type keeps the CTAs above the fold */
+body.home .hero h1 {
+    font-size: clamp(40px, 5.2vw, 72px);
+    line-height: 1.02;
+}
