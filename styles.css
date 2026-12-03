@@ -3294,10 +3294,6 @@ body.home .contact-head p {
     text-wrap: pretty;
 }
 
-/* Separate Proof from Case Studies (same paper background) */
-body.home #cases {
-    border-top: 1px solid var(--line);
-}
 
 /* Spacing formerly inline on feature case cards */
 body.home .case-feature-text h3 {
@@ -3333,4 +3329,40 @@ body.home .contact-note {
 body.home .hero h1 {
     font-size: clamp(40px, 5.2vw, 72px);
     line-height: 1.02;
+}
+
+/* Results inside each homepage case study */
+.case-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 18px 24px;
+    margin: auto 0 0;
+    padding: 22px 0 0;
+    border-top: 1px solid var(--line);
+    list-style: none;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--muted);
+}
+
+.case-stats strong {
+    display: block;
+    margin-bottom: 6px;
+    font-family: var(--serif);
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1;
+    white-space: nowrap;
+    color: var(--accent-2);
+}
+
+.case.feature .case-stats {
+    margin-top: 24px;
+    border-color: var(--line-dark);
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.case.feature .case-stats strong {
+    font-size: 44px;
+    color: var(--accent);
 }
