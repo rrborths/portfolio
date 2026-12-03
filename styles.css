@@ -3134,57 +3134,24 @@ a.article-feature { cursor: pointer; }
     pointer-events: none;
 }
 
-#case-baseline,
-#portfolio {
+#case-baseline {
     scroll-margin-top: 96px;
 }
 
 .also-built {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 14px 22px;
-    margin-top: 22px;
-    padding: 20px 26px;
-    background: var(--paper-2);
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--accent);
-    border-radius: var(--radius);
-}
-
-.also-built-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 28px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.also-built-list a {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 8px;
-    font-weight: 600;
-    font-size: 15px;
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-    transition: color 200ms ease, border-color 200ms ease;
-}
-
-.also-built-list a span {
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 400;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    margin-top: 28px;
     color: var(--muted);
 }
 
-.also-built-list a:hover {
+.also-built a {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.also-built a:hover {
     color: var(--accent-2);
-    border-bottom-color: currentColor;
 }
 
 .timeline-earlier {
@@ -3199,20 +3166,8 @@ a.article-feature { cursor: pointer; }
     color: var(--ink);
 }
 
-.os-systems {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px 18px;
-    margin-top: 28px;
-}
-
-.os-systems-label {
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--muted);
+.timeline-earlier + .timeline-earlier {
+    margin-top: 12px;
 }
 
 /* Homepage-only spacing (body.home); case-study pages keep the default rhythm */
@@ -3246,23 +3201,8 @@ body.home .job {
     padding: 22px 0;
 }
 
-body.home .also-built {
-    flex-wrap: nowrap;
-}
-
-@media (max-width: 1000px) {
-    body.home .also-built {
-        flex-wrap: wrap;
-    }
-}
-
 body.home .timeline-earlier {
     max-width: 90ch;
-}
-
-.also-built .case-tag {
-    flex: none;
-    white-space: nowrap;
 }
 
 /* ---------- Homepage redesign pass (body.home only) ---------- */
@@ -3304,8 +3244,7 @@ body.home .nav-cta:focus-visible {
     border-radius: 999px;
 }
 
-body.home .contact-card:focus-visible,
-body.home .walkthrough-preview:focus-visible {
+body.home .contact-card:focus-visible {
     border-radius: var(--radius);
 }
 
