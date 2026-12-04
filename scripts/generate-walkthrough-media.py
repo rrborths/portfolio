@@ -169,7 +169,7 @@ def generate_page(slug: str, spec: dict, timeline: dict, export: dict,
       <a class="btn btn-ghost" href="{support_url}">{support_label}</a>
     </div>
     <p class="walkthrough-disclosure">{disclosure}</p>
-    <figure class="walkthrough-player" id="walkthrough-video">
+    <figure class="walkthrough-player" id="walkthrough-video" tabindex="-1">
       <video controls playsinline preload="metadata" poster="{poster}" aria-label="{title} narrated walkthrough">
         <source src="{media}" type="video/mp4">
         <track kind="captions" src="{asset_base}/{captions_name}" srclang="en" label="English" default>
