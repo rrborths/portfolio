@@ -2237,12 +2237,29 @@ a.article-feature { cursor: pointer; }
 /* respect reduced motion */
 @media (prefers-reduced-motion: reduce) {
 
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
     *,
     *::before,
     *::after {
         animation: none !important;
         transition: none !important;
     }
+}
+
+/* Darker text accent on the light homepage sections. */
+body.home .cases .eyebrow,
+body.home .experience .eyebrow,
+body.home .cases .case:not(.feature) > .case-tag,
+body.home .experience .job-co {
+    color: #08758f;
 }
 
 /* =============================================================

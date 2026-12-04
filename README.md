@@ -16,6 +16,7 @@ case-studies/recruiting-capacity-decision-workflow/
 recruiting-control-room/                Recruiting Control Room case study and demo
 workforce-demand-capacity-lab/          Interactive workforce capacity planning lab
 walkthroughs/<app>/                     Narrated app walkthroughs and transcripts
+WALKTHROUGH-GUIDE.md                    Practical talking points and demo sequence
 media/walkthroughs/<app>/<timeline>/    Approved video, captions, poster, and muted preview
 scripts/generate-walkthrough-media.py   Refresh media only from final-approved studio exports
 vercel.json                             cleanUrls so /case-studies/marketsync-ta resolves
