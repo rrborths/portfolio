@@ -3383,3 +3383,104 @@ body.home .hero h1 {
     font-size: 44px;
     color: var(--accent);
 }
+
+/* ---------- Optimal Care leadership case studies ---------- */
+.career-overview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.career-overview .case.feature { grid-column: 1 / -1; }
+.career-overview .case { min-width: 0; padding: 30px; }
+.career-overview .case-result { color: #08758f; }
+.career-overview .case.feature { padding: 0; }
+.career-overview .case-stats { grid-template-columns: 1fr; }
+.career-overview .feature .case-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.career-overview .feature .case-stats strong { font-size: clamp(28px, 3.2vw, 40px); }
+.career-read { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: #08758f; line-height: 1.6; }
+.career-read:hover { text-decoration: underline; text-underline-offset: 5px; }
+.case.feature .career-read { margin-top: 28px; color: var(--accent); }
+.career-earlier-title { margin-top: 64px; font-family: var(--serif); font-weight: 400; font-size: 28px; }
+body.home .career-earlier-title + .case-grid { margin-top: 24px; }
+.career-story a:focus-visible, .career-story [tabindex="0"]:focus-visible { outline: 3px solid #08758f; outline-offset: 5px; border-radius: 4px; }
+.career-story .cs-hero a:focus-visible, .career-story .nav a:focus-visible { outline-color: var(--accent); }
+.career-skip { position: fixed; top: 10px; left: 10px; z-index: 200; padding: 12px 18px; background: var(--accent); color: var(--ink); border-radius: 8px; transform: translateY(-160%); }
+.career-skip:focus { transform: translateY(0); }
+.career-story main:focus { outline: none; }
+.career-story .cs-hero { padding-top: 72px; }
+.career-hero-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 5vw, 72px); }
+.career-kicker { display: block; font-family: var(--mono); color: var(--accent); font-size: 11px; text-transform: uppercase; letter-spacing: .13em; line-height: 1.7; }
+.career-story h1 { max-width: 20ch; margin-top: 16px; font-size: clamp(38px, 4.3vw, 60px); text-wrap: balance; }
+.career-story .cs-sub { color: rgba(255,255,255,.78); font-size: 17px; }
+.career-result { padding: clamp(26px, 3vw, 40px); border: 1px solid rgba(6,182,212,.26); border-radius: var(--radius); background: linear-gradient(145deg, rgba(6,182,212,.10), rgba(255,255,255,.02)); }
+.career-result-value { display: block; color: var(--accent); font-family: var(--serif); font-size: clamp(64px, 7vw, 100px); font-weight: 400; letter-spacing: -.035em; line-height: 1.1; margin: 20px 0 10px; }
+.career-result-words { font-size: clamp(42px, 4.4vw, 64px); }
+.career-result > p { font-size: 14px; color: rgba(255,255,255,.8); }
+.career-result dl { margin: 26px 0 22px; border-top: 1px solid var(--line-dark); }
+.career-result dl > div { padding: 15px 0; border-bottom: 1px solid var(--line-dark); }
+.career-result dt { font-size: 11px; font-family: var(--mono); text-transform: uppercase; color: var(--muted-dark); margin-bottom: 5px; }
+.career-result dd { font-size: 16px; }
+.career-result-note { display: block; color: rgba(255,255,255,.68); font-size: 12px; line-height: 1.6; }
+.career-reading-layout { display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; padding-top: 64px; padding-bottom: 64px; }
+.career-toc { position: sticky; top: 112px; }
+.career-story .eyebrow { color: #066278; }
+.career-toc ol { list-style: none; margin: 20px 0 30px; border-top: 1px solid var(--line); }
+.career-toc li { border-bottom: 1px solid var(--line); }
+.career-toc li a { display: block; padding: 13px 0; font-size: 13px; color: var(--muted); }
+.career-toc a:hover { color: #08758f; }
+.career-back { font-size: 12px; font-weight: 600; }
+.career-article { min-width: 0; max-width: 76ch; }
+.career-article section { padding: 0 0 48px; margin-bottom: 40px; border-bottom: 1px solid var(--line); scroll-margin-top: 110px; }
+.career-article section:last-child { margin: 0; padding-bottom: 0; border: 0; }
+.career-article h2 { font-family: var(--serif); font-size: clamp(28px, 3vw, 38px); font-weight: 400; line-height: 1.2; margin: 12px 0 24px; text-wrap: balance; }
+.career-article h3 { font-size: 19px; line-height: 1.4; margin: 32px 0 14px; font-weight: 700; }
+.career-article p { font-size: 16px; line-height: 1.85; margin-top: 18px; color: var(--muted); text-wrap: pretty; }
+.career-article p strong { color: var(--ink); }
+.career-article .career-measurement { border-left: 3px solid #08758f; background: #eeece5; padding: 18px 22px; margin-top: 28px; font-size: 13px; line-height: 1.75; }
+.career-measurement em { font-style: normal; }
+.career-table-wrap { overflow-x: auto; margin-top: 24px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: white; }
+.career-article .career-table-hint { display: none; font-size: 12px; }
+.career-table { border-collapse: collapse; width: 100%; text-align: left; font-size: 13px; }
+.career-table caption { padding: 16px; text-align: left; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #08758f; }
+.career-table th, .career-table td { padding: 16px; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.career-table thead { background: #f0eee8; }
+.career-table thead th { font-size: 12px; }
+.career-table tbody th { font-weight: 600; }
+.career-related { background: #eeece5; }
+.career-related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 32px; }
+.career-related-card { display: flex; flex-direction: column; gap: 18px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: white; transition: border-color .2s; }
+.career-related-card:hover { border-color: #08758f; }
+.career-related-card > span:first-child { font-family: var(--mono); color: var(--muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+.career-related-card h3 { font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.25; }
+.career-related-card h3 em { color: #08758f; }
+.career-related-card .career-read { margin-top: auto; }
+.career-contact { padding: 56px 0; }
+.career-contact h2 { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.25; max-width: 25ch; }
+.career-contact h2 em { color: #08758f; }
+.career-footer { padding: 30px 0; background: var(--ink); color: rgba(255,255,255,.75); font-size: 13px; }
+.career-footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.career-footer .foot-brand { color: #fff; }
+@media (max-width: 1000px) {
+    .career-overview, .career-related-grid { grid-template-columns: 1fr; }
+    .career-overview .case-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .career-overview .feature .case-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .career-hero-grid { grid-template-columns: 1fr; }
+    .career-story h1 { max-width: 22ch; }
+    .career-result { max-width: 580px; }
+    .career-result dl { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .career-reading-layout { grid-template-columns: 1fr; gap: 36px; padding-top: 40px; }
+    .career-toc { position: static; }
+    .career-toc ol { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 12px 0; }
+    .career-toc li { border-bottom: 0; }
+    .career-toc .career-back { display: none; }
+}
+@media (max-width: 600px) {
+    .career-overview .feature .case-stats { grid-template-columns: 1fr; }
+    .career-overview .case-feature-text { padding: 28px; }
+    .career-story .cs-hero { padding-top: 48px; padding-bottom: 40px; }
+    .career-story .nav-cta { display: inline-flex; gap: 6px; padding: 10px 14px; font-size: 13px; }
+    .career-article .career-table-hint { display: block; }
+    .career-story .spec-strip { margin-top: 32px; grid-template-columns: 1fr 1fr; }
+    .career-story .spec-cell { padding: 16px; }
+    .career-story .spec-cell .v { font-size: 12px; }
+    .career-story .spec-cell .k { font-size: 10px; }
+    .career-table th, .career-table td { padding: 12px; min-width: 100px; }
+    .career-table thead th:first-child, .career-table tbody th { min-width: 140px; }
+    .career-toc li a { padding: 8px 0; }
+}

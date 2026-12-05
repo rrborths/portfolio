@@ -11,6 +11,10 @@ Static site, deployed on Vercel.
 index.html                              Homepage (single page, section anchors)
 styles.css                              Shared design system — tokens + all components
 case-studies/marketsync-ta/index.html   Case study: MarketSync TA
+case-studies/optimal-care-recruiting-operations/  Recruiting operating-model case study
+case-studies/optimal-care-employee-referrals/     Employee referral program case study
+case-studies/optimal-care-clinical-hiring/        Clinical hiring performance case study
+case-studies/optimal-care-workforce-decisions/    Workforce decision-support case study
 case-studies/recruiting-capacity-decision-workflow/
                                         Case study: governed n8n capacity workflow
 recruiting-control-room/                Recruiting Control Room case study and demo
